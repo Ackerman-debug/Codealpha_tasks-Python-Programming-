@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+# But keep the .gitignore and .gitattributes files tracked
+!.gitignore
+!.gitattributes
+
+# Local editor and python caches
+.vscode/
+**/__pycache__/
+*.pyc
